@@ -2,4 +2,4 @@
 
 2. [CSS basico](https://github.com/edgarasekas/htmlcss/wiki/CSS-B%C3%A1sico)
 
-3. [añadir css a ficheros](https://github.com/edgarasekas/htmlcss/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros)
+3. [Añadir CSS a ficheros](https://github.com/edgarasekas/htmlcss/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros)
