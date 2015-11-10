@@ -1,7 +1,8 @@
+```html
 1ª forma
 
 NO debe usarse
-```html
+
 <!doctype html>
 <html>
 
