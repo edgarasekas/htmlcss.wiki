@@ -4,6 +4,6 @@
 
 3. [Añadir CSS a ficheros](https://github.com/edgarasekas/htmlcss/wiki/A%C3%B1adir-CSS-a-nuestros-ficheros)
 
-4.
+4. [Selector Clase](https://github.com/edgarasekas/htmlcss/wiki/_new)
 
-5. [selector identidad](https://github.com/edgarasekas/htmlcss/wiki/Selector-Identidad/_edit)
+5. [Selector Identidad](https://github.com/edgarasekas/htmlcss/wiki/Selector-Identidad/_edit)
