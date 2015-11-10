@@ -2,5 +2,5 @@
 
 **selector { propiedad : valor }**
 ´´´css
-p { color : blue; )
+p { color : blue; }
 ´´´
