@@ -1,10 +1,8 @@
-2 CSS
-2.1 Css básico
+# clausulas CSS
 
-
-
-Formación de reglas CSS
-
-selector { propiedad : valor }
-
+**selector { propiedad : valor }**
+´´´css
 p { color : blue; )
+
+
+´´´
