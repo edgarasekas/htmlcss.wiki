@@ -1,6 +1,6 @@
 # clausulas CSS
 
 **selector { propiedad : valor }**
-´´´css
+```css
 p { color : blue; }
-´´´
+```
